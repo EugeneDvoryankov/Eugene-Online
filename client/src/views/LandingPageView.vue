@@ -30,8 +30,8 @@ export default {
 
 <template>
   <!-- WHY EUGENE-ONLINE -->
-  <BContainer fluid tag="section" class="why-section py-5">
-    <div class="landing-intro text-center mx-auto mb-5">
+  <BContainer fluid tag="section" class="why-section pt-4 pb-5">
+    <div class="landing-intro text-center mx-auto">
       <h1>{{ t('home.why') }}</h1>
 
       <p class="why-subtitle">
@@ -48,11 +48,10 @@ export default {
         </BButton>
       </div>
     </div>
-
   </BContainer>
 
   <!-- INTERACTIVE DESIGN DEMO -->
-  <BContainer fluid tag="section" class="design-demo py-5">
+  <BContainer fluid tag="section" class="design-demo">
     <div class="design-demo-card">
       <div>
         <span class="design-demo-label">

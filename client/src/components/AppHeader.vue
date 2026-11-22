@@ -5,12 +5,6 @@
     <div class="header">
 
       <RouterLink to="/" class="logo-link d-none d-md-flex">
-        
-        <img 
-            src="./eugene-online-logo.svg"
-            alt=""
-            class="company-logo"
-          />  
 
         <span class="company-name text-white">{{ brandName }}</span>
 
@@ -159,7 +153,7 @@ export default {
 .header {
   overflow: hidden;
   background-color: var(--on-header-bg);
-  padding: 20px 10px;
+  padding: 8px 10px;
 }
 
 .header-link{
@@ -195,7 +189,7 @@ export default {
 .header a {
   float: left;
   text-align: center;
-  padding: 12px;
+  padding: 10px 12px;
   text-decoration: none;
   font-size: 18px; 
   line-height: 25px;
