@@ -1,4 +1,5 @@
 <script lang="ts">
+import { publicLink } from '@/seo';
 import { t } from '@/i18n';
 import { BButton, BCol, BContainer, BForm, BFormGroup, BFormInput, BRow, useToast } from 'bootstrap-vue-next';
 import * as api from '../api';
@@ -28,7 +29,7 @@ export default {
         await api.loginUser(this.email, this.password);
         await auth.setCredentials(this.email, this.password);
         this.toast.create({ title: t('auth.loggedIn'), body: t('auth.loginConfirmed'), variant: 'success' });
-        this.router.push('/');
+      this.router.push(publicLink('/'));
         // eslint-disable-next-line @typescript-eslint/no-unused-vars
       } catch (error) {
         this.toast.create({ title: t('auth.loginFailed'), body: t('auth.loginCredentials'), variant: 'danger' });

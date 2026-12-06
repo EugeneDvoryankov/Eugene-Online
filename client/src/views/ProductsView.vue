@@ -1,5 +1,6 @@
 <script lang="ts">
 import { formatLocale, t } from '@/i18n';
+import { publicLink } from '@/seo';
 import { translateDefaultProductText } from '@/i18n/defaultProducts';
 import { useRouter, useRoute } from 'vue-router';
 import { BButton, BCol, BContainer, BRow, useToast } from 'bootstrap-vue-next';
@@ -82,7 +83,7 @@ export default {
       this.selectedCategory = category;
 
       this.router.push({
-        path: '/products',
+        path: publicLink('/products'),
         query: category === 'all' ? {} : { category },
       });
     },

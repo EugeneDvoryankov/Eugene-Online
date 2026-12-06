@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { publicLink } from '@/seo';
 import { t } from '@/i18n';
 import { computed, onMounted, ref } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
@@ -260,7 +261,7 @@ onMounted(() => {
   <section v-if="!showDemoPayment" class="container py-5">
     <h2>Betalning</h2>
     <p>Kontakta oss för betalningsuppgifter och ange ditt ordernummer.</p>
-    <RouterLink to="/contact">Kontakta OnlineNow</RouterLink>
+      <RouterLink :to="publicLink('/contact')">Kontakta OnlineNow</RouterLink>
   </section>
   <div v-else class="bg-light py-4">
     <div class="container" style="max-width: 900px">

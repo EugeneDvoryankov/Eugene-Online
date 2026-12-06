@@ -1,14 +1,15 @@
 import { computed, readonly, ref } from 'vue';
 import { messages } from './messages';
 
-type Language = 'en' | 'sv';
+export type Language = 'en' | 'sv';
 export type MessageKey = keyof typeof messages;
 
 const storageKey = 'onlinenow-language';
 
 function getInitialLanguage(): Language {
+  if (typeof window === 'undefined') return 'en';
   try {
-    return globalThis.localStorage.getItem(storageKey) === 'sv' ? 'sv' : 'en';
+    return window.localStorage.getItem(storageKey) === 'sv' ? 'sv' : 'en';
   } catch {
     return 'en';
   }
@@ -23,11 +24,16 @@ export function t(key: MessageKey): string {
   return messages[key][language.value];
 }
 
-export function toggleLanguage(): void {
-  selectedLanguage.value = language.value === 'en' ? 'sv' : 'en';
+export function setLanguage(nextLanguage: Language): void {
+  selectedLanguage.value = nextLanguage;
+  if (typeof window === 'undefined') return;
   try {
-    globalThis.localStorage.setItem(storageKey, language.value);
+    window.localStorage.setItem(storageKey, nextLanguage);
   } catch {
     // The current tab can still change languages when storage is unavailable.
   }
+}
+
+export function toggleLanguage(): void {
+  setLanguage(language.value === 'en' ? 'sv' : 'en');
 }

@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { brandName } from '@/branding';
 import { t } from '@/i18n';
+import { publicLink } from '@/seo';
 </script>
 
 <template>
@@ -9,18 +10,18 @@ import { t } from '@/i18n';
       <div class="row">
         <div class="col-md-3 col-6 d-flex flex-column mb-4">
           <span class="fw-bold mb-2 footer-body-text">{{ t('footer.services') }}</span>
-          <RouterLink to="/products?category=consultation&scrollTop=true" class="footer-link">{{ t('services.consultation') }}</RouterLink>
-          <RouterLink to="/products?category=webdev&scrollTop=true" class="footer-link">{{ t('services.web') }}</RouterLink>
-          <RouterLink to="/products?category=appdev&scrollTop=true" class="footer-link">{{ t('services.app') }}</RouterLink>
-          <RouterLink to="/products?category=design&scrollTop=true" class="footer-link">{{ t('services.design') }}</RouterLink>
+          <RouterLink :to="publicLink('/products', '?category=consultation&scrollTop=true')" class="footer-link">{{ t('services.consultation') }}</RouterLink>
+          <RouterLink :to="publicLink('/products', '?category=webdev&scrollTop=true')" class="footer-link">{{ t('services.web') }}</RouterLink>
+          <RouterLink :to="publicLink('/products', '?category=appdev&scrollTop=true')" class="footer-link">{{ t('services.app') }}</RouterLink>
+          <RouterLink :to="publicLink('/products', '?category=design&scrollTop=true')" class="footer-link">{{ t('services.design') }}</RouterLink>
         </div>
 
         <div class="col-md-3 col-6 d-flex flex-column mb-4">
           <span class="fw-bold mb-2 footer-body-text">{{ t('footer.company') }}</span>
-          <RouterLink to="/about-us?scrollTop=true" class="footer-link">{{ t('nav.about') }}</RouterLink>
-          <RouterLink to="/contact?scrollTop=true" class="footer-link">{{ t('nav.contact') }}</RouterLink>
-          <RouterLink to="/blogs?scrollTop=true" class="footer-link">{{ t('nav.blog') }}</RouterLink>
-          <RouterLink to="/career?scrollTop=true" class="footer-link">{{ t('nav.careers') }}</RouterLink>
+          <RouterLink :to="publicLink('/about-us', '?scrollTop=true')" class="footer-link">{{ t('nav.about') }}</RouterLink>
+          <RouterLink :to="publicLink('/contact', '?scrollTop=true')" class="footer-link">{{ t('nav.contact') }}</RouterLink>
+          <RouterLink :to="publicLink('/blogs', '?scrollTop=true')" class="footer-link">{{ t('nav.blog') }}</RouterLink>
+          <RouterLink :to="publicLink('/career', '?scrollTop=true')" class="footer-link">{{ t('nav.careers') }}</RouterLink>
         </div>
 
         <div

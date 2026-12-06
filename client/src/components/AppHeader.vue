@@ -4,7 +4,7 @@
 
     <div class="header">
 
-      <RouterLink to="/" class="logo-link d-none d-md-flex">
+      <RouterLink :to="publicLink('/')" class="logo-link d-none d-md-flex">
         
         <img 
             src="./eugene-online-logo.svg"
@@ -34,26 +34,26 @@
             type="button"
             class="language-toggle"
             :lang="language === 'en' ? 'sv' : 'en'"
-            @click="toggleLanguage"
+            @click="switchLanguage"
           >
             {{ language === 'en' ? 'Svenska' : 'English' }}
           </button>
           <RouterLink
-            to="/" class="header-link">
+            :to="publicLink('/')" class="header-link">
             {{ t('nav.home') }}
           </RouterLink>
           <RouterLink
-            to="/about-us" class="header-link"
+            :to="publicLink('/about-us')" class="header-link"
           >
             {{ t('nav.about') }}
           </RouterLink>
           <RouterLink
-            to="/products" class="header-link"
+            :to="publicLink('/products')" class="header-link"
           >
             {{ t('nav.services') }}
           </RouterLink>
           <RouterLink 
-            to="/contact" class="header-link"
+            :to="publicLink('/contact')" class="header-link"
             >{{ t('nav.contact') }}
           </RouterLink>
         </div>
@@ -69,6 +69,7 @@
 <script lang="ts">
 import { brandName } from '@/branding';
 import { language, t, toggleLanguage } from '@/i18n';
+import { publicLink, publicUrl } from '@/seo';
 import { RouterLink, useRouter } from 'vue-router';
 import * as auth from '../services/auth';
 import type { User } from '@/types';
@@ -117,7 +118,7 @@ export default {
       console.log('Logging out');
       auth.clearCredentials();
       // Redirect to the landing page in case the user is on an authenticated route
-      this.router.push('/');
+      this.router.push(publicLink('/'));
     },
   },
   setup() {
@@ -130,7 +131,17 @@ export default {
       mode.value = mode.value === 'dark' ? 'light' : 'dark'; 
     }
 
-    return { brandName, t, language, toggleLanguage, router, mode, toggleTheme };
+    function switchLanguage() {
+      const next = language.value === 'en' ? 'sv' : 'en';
+      const { meta, query, hash } = router.currentRoute.value;
+      if (meta.publicPath) {
+        void router.push({ path: publicUrl(meta.publicPath, next), query, hash });
+      } else {
+        toggleLanguage();
+      }
+    }
+
+    return { brandName, t, language, publicLink, switchLanguage, router, mode, toggleTheme };
     
   },
   async mounted() {

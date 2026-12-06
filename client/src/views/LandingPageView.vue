@@ -1,4 +1,5 @@
 <script lang="ts">
+import { publicLink } from '@/seo';
 import { t } from '@/i18n';
 import { computed } from 'vue';
 import LandingPageDrawing from '@/components/icons/LandingPageDrawing.vue';
@@ -8,7 +9,7 @@ import { BButton, BContainer } from 'bootstrap-vue-next';
 export default {
   setup() {
     const whatsappUrl = computed(() => `https://wa.me/46700171837?text=${encodeURIComponent(t('home.whatsappMessage'))}`);
-    return { t, whatsappUrl };
+      return { t, publicLink, whatsappUrl };
   },
   components: {
     BContainer,
@@ -181,7 +182,7 @@ export default {
           <BButton
             variant="light"
             size="lg"
-            to="/products"
+            :to="publicLink('/products')"
           >
             {{ t('nav.services') }}
           </BButton>
@@ -278,7 +279,7 @@ export default {
           </div>
 
           <RouterLink
-            to="/about-us"
+            :to="publicLink('/about-us')"
             class="team-link d-flex align-items-center gap-2"
           >
             <h3 class="mb-0">

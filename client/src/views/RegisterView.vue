@@ -1,4 +1,5 @@
 <script lang="ts">
+import { publicLink } from '@/seo';
 import { t } from '@/i18n';
 import { BButton, BCol, BContainer, BForm, BFormGroup, BFormInput, BRow, useToast } from 'bootstrap-vue-next';
 import * as api from '../api';
@@ -30,7 +31,7 @@ export default {
         await api.createUser(this.email, this.password, this.companyName);
         await auth.setCredentials(this.email, this.password);
         this.toast.create({ title: t('auth.created'), body: t('auth.loginConfirmed'), variant: 'success' });
-        this.router.push('/');
+      this.router.push(publicLink('/'));
       } catch (error) {
         const title = t('auth.registerFailed');
         let body = t('common.tryAgain');

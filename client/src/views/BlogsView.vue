@@ -1,5 +1,6 @@
 <script lang="ts">
 import { formatLocale, t } from '@/i18n';
+import { publicLink } from '@/seo';
 import type { Blog } from '@/types';
 import { BCol, BContainer, BLink, BRow, useToast } from 'bootstrap-vue-next';
 import * as api from '../api';
@@ -26,7 +27,7 @@ export default {
   setup() {
     const toast = useToast();
     const route = useRoute();
-    return { t, formatLocale, toast, route };
+    return { t, formatLocale, publicLink, toast, route };
   },
   async mounted() {
     await this.fetchBlogs();
@@ -66,14 +67,14 @@ export default {
             <div class="d-flex flex-column gap-1">
               <div class="d-flex justify-content-between align-items-center">
                 <h1>{{ blog.title }}</h1>
-                <BLink :to="`/blogs#blog-${blog.id}`" underline-offset="1" class="fs-4">#</BLink>
+                <BLink :to="publicLink('/blogs', `#blog-${blog.id}`)" underline-offset="1" class="fs-4">#</BLink>
               </div>
               <span class="text-secondary">{{ t('blog.published') }} {{ new Date(blog.uploadAt).toLocaleDateString(formatLocale, { day: '2-digit', month: 'long', year: 'numeric' }) }}</span>
             </div>
             <p>{{ blog.content }}</p>
           </BContainer>
         </BContainer>
-        <BContainer v-else class="text-secondary">{{ t('blog.empty') }}</BContainer>
+        <BContainer v-else-if="blogs" class="text-secondary">{{ t('blog.empty') }}</BContainer>
       </BCol>
     </BRow>
   </BContainer>
