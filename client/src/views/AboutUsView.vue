@@ -5,33 +5,13 @@
         <div class="card-body d-flex flex-column justify-content-center">
           <h1 class="card-title font-weight-bold mb-4">{{ t('nav.about') }}</h1>
 
-          <p class="card-text">
-            {{ t('about.visibility') }}
+          <p class="card-text" style="white-space: pre-line">
+            {{ t('about') }}
           </p>
 
-          <p class="card-text">
-            {{ t('about.history') }}
-          </p>
-
-          <p class="card-text">
-            {{ t('about.strategy') }}
-          </p>
-
-          <p class="card-text">
-            {{ t('about.services') }}
-          </p>
-
-          <p class="card-text">
-            {{ t('about.goal') }}
-          </p>
-
-          <p class="card-text">
-            {{ t('about.future') }}
-          </p>
-
-          <p class="card-text">
-            {{ t('about.design') }}
-          </p>
+          <RouterLink :to="publicLink('/contact', '?scrollTop=true')" class="btn btn-primary align-self-center">
+            {{ t('contact.projectCta') }}
+          </RouterLink>
         </div>
       </div>
     </div>
@@ -40,9 +20,10 @@
 
 <script lang="ts">
 import { t } from '@/i18n';
+import { publicLink } from '@/seo';
 export default {
   setup() {
-    return { t };
+    return { t, publicLink };
   },
   name: 'AboutUs',
 };

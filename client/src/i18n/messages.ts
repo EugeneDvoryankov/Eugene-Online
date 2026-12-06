@@ -12,7 +12,7 @@ export const messages = {
 
   'footer.services': {"en": "Services", "sv": "Tjänster"},
   'footer.company': {"en": "Company", "sv": "Företaget"},
-  'footer.tagline': {"en": "A Swedish IT consultancy with a difference", "sv": "Sveriges mest unika konsultbolag"},
+  'footer.tagline': {"en": "You cannot succeed without taking a risk", "sv": "Man kan inte lyckas utan att ta en risk"},
   'footer.copyright': {"en": `© 2026 ${brandName}. All rights reserved.`, "sv": `© 2026 ${brandName}. Alla rättigheter förbehållna.`},
 
   'services.consultation': {"en": "Consulting", "sv": "Konsultation"},
@@ -28,44 +28,53 @@ export const messages = {
   'services.orderError': {"en": "Could not place the order", "sv": "Kunde inte genomföra beställningen"},
 
   'home.why': {"en": `Why choose ${brandName}?`, "sv": `Varför välja ${brandName}?`},
-  'home.intro': {"en": "We build fast, flexible digital solutions that are easy to extend.", "sv": "Vi bygger moderna digitala lösningar som är snabba, flexibla och enkla att vidareutveckla."},
+  'home.intro': {"en": "You work directly with me from the first sketch to launch", "sv": "Du har direktkontakt med mig från första skiss till lansering"},
   'home.fast': {"en": "Fast", "sv": "Snabbt"},
-  'home.fastDescription': {"en": "Modern tools and efficient development deliver fast websites and help you get from idea to launch sooner.", "sv": "Moderna tekniker och effektiv utveckling ger snabba webbplatser och kortare väg från idé till färdig produkt."},
+  'home.fastDescription': {"en": "I optimise images and keep pages lightweight so visitors can get to what they need quickly.", "sv": "Jag optimerar bilder och håller sidorna lätta så att besökare snabbt kommer åt det de söker."},
   'home.responsive': {"en": "Responsive", "sv": "Responsivt"},
-  'home.responsiveDescription': {"en": "Your site works on phones, tablets and computers from day one.", "sv": "Lösningen skalar korrekt till alla enheter. Den fungerar på mobil, surfplatta och dator från första början."},
+  'home.responsiveDescription': {"en": "I test your site on small and large screens so visitors can read, navigate and get in touch on any device.", "sv": "Jag testar sidan på små och stora skärmar så att besökare kan läsa, hitta rätt och kontakta dig även från mobilen."},
   'home.flexible': {"en": "Flexible", "sv": "Flexibelt"},
-  'home.flexibleDescription': {"en": "We tailor the design, colors and features to your needs and brand.", "sv": "Design, färger och funktioner kan anpassas efter företagets behov och varumärke."},
+  'home.flexibleDescription': {"en": "The design, copy and features reflect your business and what your customers need from the site.", "sv": "Design, text och funktioner anpassas efter ditt företag och vad dina kunder behöver kunna göra på sidan."},
   'home.extensible': {"en": "Easy to extend", "sv": "Utbyggbart"},
-  'home.extensibleDescription': {"en": "We use reusable components so your site can grow with your business.", "sv": "Vi bygger med återanvändbara komponenter så att lösningen kan växa tillsammans med företaget."},
+  'home.extensibleDescription': {"en": "Start with the pages you need today and add more content or features as your business grows.", "sv": "Börja med de sidor du behöver idag och lägg till innehåll eller funktioner när företaget växer."},
   'home.demo': {"en": "INTERACTIVE DEMO", "sv": "INTERAKTIV DEMO"},
-  'home.demoTitle': {"en": "Try the design yourself", "sv": "Testa vår design själv"},
-  'home.demoDescription': {"en": "Choose a color to see how the site can match your brand.", "sv": "Välj en färg och se hur webbplatsens design kan anpassas efter ditt företags varumärke."},
+  'home.demoTitle': {"en": "Try the design yourself", "sv": "Testa designen själv"},
+  'home.demoDescription': {"en": "Try a different accent colour to see how one design can suit different brands.", "sv": "Prova en annan accentfärg och se hur samma design kan passa olika varumärken."},
   'home.reset': {"en": "Reset", "sv": "Återställ"},
-  'home.heroEmphasis': {"en": "boring", "sv": "tråkiga"},
-  'home.heroDescription': {"en": "We’re a Swedish IT consultancy working with businesses of all sizes.", "sv": "Sveriges mest unika konsultbolag specialiserad inom allting IT vill jobba med dig, liten som stor"},
-  'home.signUp': {"en": "Sign up", "sv": "Registrera dig"},
-  'home.companyAccount': {"en": "Start with a business account.", "sv": "Börja med ett företagskonto."},
+  'home.heroEmphasis': {"en": "small businesses", "sv": "småföretag"},
+  'home.heroDescription': {"en": "I build websites that explain what your business does and make it easy for customers to get in touch.", "sv": "Jag bygger hemsidor som gör det enkelt för kunder att förstå vad ditt företag erbjuder och att höra av sig."},
+  'home.companyAccount': {"en": "Keep track of your orders in one place.", "sv": "Samla dina beställningar på ett ställe."},
   'home.createAccount': {"en": "Create an account", "sv": "Skapa konto"},
-  'home.meetTeam': {"en": "Meet the team", "sv": "Möt teamet"},
-  'home.chat': {"en": "Chat with us", "sv": "Chatta med oss"},
-  'home.heroStart': {"en": "We handle the", "sv": "Vi löser det"},
-  'home.heroEnd': {"en": "technical work", "sv": "tekniska"},
+  'home.meetEugene': {"en": "Meet Eugene", "sv": "Lär känna Eugene"},
+  'home.chat': {"en": "Chat with me", "sv": "Chatta med mig"},
+  'home.heroStart': {"en": "Web development for", "sv": "Webbutveckling för"},
+  'home.heroEnd': {"en": "in Gothenburg", "sv": "i Göteborg"},
   'home.getStarted': {"en": "Get started.", "sv": "Kom igång."},
   'home.purple': {"en": "Purple", "sv": "Lila"},
   'home.blue': {"en": "Blue", "sv": "Blå"},
   'home.green': {"en": "Green", "sv": "Grön"},
   'home.orange': {"en": "Orange", "sv": "Orange"},
-  'home.whatsappLabel': {"en": "Chat with us on WhatsApp", "sv": "Chatta med oss på WhatsApp"},
+  'home.whatsappLabel': {"en": "Chat with me on WhatsApp", "sv": "Chatta med mig på WhatsApp"},
   'home.whatsappMessage': {"en": `Hi! I would like to chat with ${brandName}`, "sv": `Hej! Jag vill chatta med ${brandName}`},
 
-  'about.design': {"en": "We believe the right design and digital marketing strategy can help you overcome challenges and get your business noticed.", "sv": "Med tanke på vikten av webbplatsers betydelse och digital marknadsföring i dagens internetdrivna miljö är vi övertygade om att vår design och strategi kan hjälpa dig övervinna utmaningar och placera ditt företag i rampljuset."},
-  'about.future': {"en": "The future is digital. Make sure your business is ready for it.", "sv": "Framtiden är digital - låt ditt företag vara det också!"},
-  'about.goal': {"en": `A strong online presence helps businesses compete. ${brandName} provides websites, branding and marketing services, with a strategy tailored to your business and your customers.`, "sv": `I dagens internetdrivna och starkt kopplade ekonomi kan företag helt enkelt inte överleva affärsmässigt utan en stark online närvaro. ${brandName} tillhandahåller inte bara en webbplats, varumärke eller en marknadsföringsstrategi, utan målet är att tillhandahålla rätt digital marknadsföringsstrategi och tjänster som får jobbet gjort för ditt företag och dina kunder.`},
-  'about.services': {"en": "We continue to develop our services across digital marketing and branding.", "sv": "Vi utvecklar oss ständigt gentemot kundernas tjänster till att omfatta alla aspekter av digital marknadsföring och varumärkesprofilering."},
-  'about.strategy': {"en": "In 2022, we adapted to changing market needs. Today, a website works best as part of a broader strategy for how customers find and engage with your business online.", "sv": "Under 2022 svängde vi för att matcha förändrade marknads- och kravbehov. I dagens konstant uppkopplade samhälle räcker inte bara en webbplats till för ett företag, utan dess närvaro online bör förankras i en omfattande strategi där webbplatsen är en del av den strategin."},
-  'about.history': {"en": "The business started in 2021 to help businesses find a cost-effective way to own a high-quality website.", "sv": "Verksamheten startade 2021 för att hjälpa företag att hitta det bästa och mest kostnadseffektiva alternativet för att äga en webbplats av hög kvalitet."},
-  'about.visibility': {"en": "Many businesses struggle to get noticed online. We developed services that help customers find you quickly and leave you free to focus on running your business. We offer digital marketing, branding, professional web design and consulting. We help our customers make the most of their investment with practical strategies, well-designed websites and an eye on costs.", "sv": "Många företag och verksamheter kämpar för att synas online och vi har därför utvecklat omfattande lösningar som ser till att du snabbt och lätt hittas online. Detta innebär att du kan sluta oroa dig och effektivt börja driva ditt företag. Vi erbjuder digital marknadsföring, branding, professionell webbdesign och konsulttjänster och vi är stolta över vårt arbete. Detta ger kunderna det bästa värdet för deras investering. Vi skapar inte bara digitala marknadsföringsstrategier och fantastiska webbplatser utan hjälper också kunder att spara pengar på vägen."},
+  'about': {
+    en: `I want you to feel proud every time you share a link to your website. You’ve put time, energy and care into building your business. That should come through when someone finds you online.
 
+I’m Eugene, and I run ${brandName} from Gothenburg. My years at Chalmers shaped me as a developer and as a person. I learned to be patient when the answer wasn’t obvious, to ask questions, and to keep going until I found a solution I could stand behind. What I love about web development is putting all of that to work to make something that matters to someone else.
+
+When we work together, we start with what you’re most proud of in your business. I listen to how you talk about your work and how you want customers to feel when they first visit your site. Then we build a website that feels like yours and gives visitors the confidence to take the next step and get in touch.
+
+Tell me about your business and how you’d like to feel the next time someone asks to see your website.`,
+    sv: `Jag vill att du ska känna dig stolt varje gång du skickar länken till din hemsida. Du har lagt tid, energi och omsorg på att bygga ditt företag. Det ska märkas när någon hittar dig på nätet.
+
+Jag heter Eugene och driver ${brandName} från Göteborg. Min långa resa på Chalmers formade mig både som utvecklare och som person. Jag lärde mig att ha tålamod när svaret inte var självklart, att våga ställa frågor och att fortsätta tills jag hittade en lösning jag kunde stå för. Det jag älskar med webbutveckling är att få använda allt det för att skapa något som betyder något för någon annan.
+
+När du jobbar med mig börjar vi med det du själv är mest stolt över i ditt företag. Jag lyssnar på hur du berättar om ditt arbete och vad du hoppas att en kund ska känna vid första besöket. Sedan bygger vi en hemsida där du känner igen dig och där besökaren får förtroende nog att ta nästa steg och höra av sig.
+
+Berätta gärna om ditt företag och vad du skulle vilja känna nästa gång någon frågar efter din hemsida.`,
+  },
+
+  'contact.projectCta': {"en": "Tell me about your project", "sv": "Berätta om ditt projekt"},
   'contact.intro': {"en": "Have a question? Send us a message and we’ll get back to you.", "sv": "Har du frågor? Skicka ett meddelande så hör vi av oss!"},
   'contact.name': {"en": "Name", "sv": "Namn"},
   'contact.message': {"en": "Message", "sv": "Meddelande"},

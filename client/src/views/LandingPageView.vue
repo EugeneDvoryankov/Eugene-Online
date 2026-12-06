@@ -174,11 +174,11 @@ export default {
           {{ t('home.heroEnd') }}
         </h1>
 
-        <h3 class="hero-subtitle fs-4">
+        <p class="hero-subtitle h3 fs-4">
           {{ t('home.heroDescription') }}
-        </h3>
+        </p>
 
-        <div class="d-flex flex-row gap-3 mt-4">
+        <div class="d-flex flex-row flex-wrap gap-3 mt-4">
           <BButton
             variant="light"
             size="lg"
@@ -191,9 +191,9 @@ export default {
           <BButton
             class="theme-primary-button"
             size="lg"
-            to="/register"
+            :to="publicLink('/contact', '?scrollTop=true')"
           >
-            {{ t('home.signUp') }}
+            {{ t('contact.projectCta') }}
           </BButton>
         </div>
       </div>
@@ -249,7 +249,7 @@ export default {
           </BButton>
         </div>
 
-        <!-- MEET THE TEAM -->
+        <!-- ABOUT EUGENE -->
         <div
           class="
             theme-primary-card
@@ -283,7 +283,7 @@ export default {
             class="team-link d-flex align-items-center gap-2"
           >
             <h3 class="mb-0">
-              {{ t('home.meetTeam') }}
+              {{ t('home.meetEugene') }}
             </h3>
 
             <i class="bi bi-arrow-up-right"></i>
@@ -554,7 +554,7 @@ export default {
    ========================================================= */
 
 .vh-70 {
-  height: 70vh;
+  min-height: 70vh;
 }
 
 .vh-80 {

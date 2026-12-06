@@ -7,7 +7,7 @@
       <RouterLink :to="publicLink('/')" class="logo-link d-none d-md-flex">
         
         <img 
-            src="./eugene-online-logo.svg"
+            :src="logo"
             alt=""
             class="company-logo"
           />  
@@ -75,6 +75,7 @@ import * as auth from '../services/auth';
 import type { User } from '@/types';
 import * as api from '../api';
 import BookingModal from './BookingModal.vue';
+import { useBrandLogo } from './useBrandLogo';
 import { BButton, BDropdown, BDropdownItem, useColorMode } from 'bootstrap-vue-next';
 
 /* const username = computed(() => {
@@ -123,6 +124,7 @@ export default {
   },
   setup() {
     const router = useRouter();
+    const logo = useBrandLogo();
 
     const colorModeOptions = { persist: true, initialValue: 'dark' } as const;
     const mode = useColorMode(colorModeOptions);
@@ -141,7 +143,7 @@ export default {
       }
     }
 
-    return { brandName, t, language, publicLink, switchLanguage, router, mode, toggleTheme };
+    return { brandName, logo, t, language, publicLink, switchLanguage, router, mode, toggleTheme };
     
   },
   async mounted() {

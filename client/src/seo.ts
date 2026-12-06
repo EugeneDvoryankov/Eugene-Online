@@ -4,16 +4,16 @@ import { language, type Language } from './i18n';
 export const siteOrigin = 'https://eugene-online.com';
 export const publicPages = {
   '/': {
-    en: { title: 'Web Development & IT Consulting in Gothenburg', description: 'Eugene-Online builds websites and web applications for businesses. Explore web design, development and IT consulting in Gothenburg, Sweden.' },
-    sv: { title: 'Webbutveckling & IT-konsulting i Göteborg', description: 'Eugene-Online bygger hemsidor och webbapplikationer för företag. Upptäck våra tjänster inom webbdesign, utveckling och IT-konsulting i Göteborg.' },
+    en: { title: 'Web Development for Small Businesses in Gothenburg', description: 'Eugene-Online builds websites for small businesses in Gothenburg. Work directly with Eugene from the first sketch to launch.' },
+    sv: { title: 'Webbutveckling för småföretag i Göteborg', description: 'Eugene-Online bygger hemsidor för småföretag i Göteborg. Du har direktkontakt med Eugene från första skiss till lansering.' },
   },
   '/products': {
     en: { title: 'Web Development, App Development & Design Services', description: 'Explore Eugene-Online’s services for businesses, including website development, app development, design and IT consulting.' },
     sv: { title: 'Webbutveckling, apputveckling & design', description: 'Se Eugene-Onlines tjänster för företag inom webbutveckling, apputveckling, design och IT-konsulting.' },
   },
   '/about-us': {
-    en: { title: 'About Our Swedish Web Development Consultancy', description: 'Get to know Eugene-Online and our approach to helping businesses build websites and develop their digital presence.' },
-    sv: { title: 'Om oss och vårt arbete med webbutveckling', description: 'Lär känna Eugene-Online och hur vi hjälper företag att bygga hemsidor, utveckla sina varumärken och synas digitalt.' },
+    en: { title: 'Meet Eugene, a Web Developer in Gothenburg', description: 'Meet Eugene and see how a website project works, from the first conversation through design, testing and launch.' },
+    sv: { title: 'Om Eugene, webbutvecklare i Göteborg', description: 'Lär känna Eugene och se hur ett webbprojekt går till, från första samtal till design, test och lansering.' },
   },
   '/contact': {
     en: { title: 'Contact Our Web Development Team', description: 'Contact Eugene-Online to discuss your website, web application or IT consulting project.' },

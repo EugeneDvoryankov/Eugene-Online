@@ -1,14 +1,36 @@
-<svg width="256" height="436" viewBox="0 0 256 436" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <g transform="translate(0 0)">
-    <path d="M128 0C57.31 0 0 57.31 0 128C0 224 128 436 128 436C128 436 256 224 256 128C256 57.31 198.69 0 128 0Z" fill="url(#pinGradient)"/>
-    <circle cx="128" cy="128" r="73" fill="#B4203A"/>
-    <circle cx="128" cy="128" r="53" fill="#FFD500"/>
-    <circle cx="128" cy="128" r="32" fill="black"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <rect class="brand-background" x="1" y="1" width="62" height="62" rx="15" fill="#e7000b"/>
+  <g class="brand-initials" color="#ffffff">
+    <path fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"
+          d="M 8.2 15.4
+             C 11.2 22.1 19.9 25.1 26 20.8
+             C 29.1 18.8 29.2 15.3 24.6 15.3
+             C 18.1 15.1 14.4 19.9 14.2 24.8
+             C 14 28.4 18.1 31.3 21.3 31.4
+             C 23.3 31.4 23.8 28.7 20.4 29.1
+             C 15.6 29.6 10.8 32.2 8.6 37.1
+             C 6.3 42.5 8.7 47.6 13.6 49
+             C 19.5 50.9 26.1 47.8 30 37.8"/>
+    <path fill="currentColor" fill-rule="evenodd"
+          d="M 52.8 15.5
+             C 61.5 18 58.2 32.9 50.5 43.5
+             C 45.2 50.8 37.5 54 32.8 49.1
+             C 26.2 42.5 32.1 28.2 39 21.2
+             C 43.7 16.6 48.6 14.4 52.8 15.5 Z
+             M 52.5 17
+             C 47.5 16.5 42.7 20.1 38.9 25.5
+             C 33.7 32.6 30.8 41.9 34.3 47.1
+             C 38 52.6 44.4 49.2 49.4 42.1
+             C 55.5 33.6 59.3 18.7 52.5 17 Z"/>
+    <path fill="currentColor"
+          d="M 36.8 36
+             C 33.3 30 39.9 19.9 47.5 19.1
+             C 54.7 18.1 57.8 22.8 56.3 27.3
+             C 54.8 32.2 50.4 35 46 34.8
+             C 42.4 34.7 40 31.5 42.6 27.8
+             C 41.4 32.1 45.4 34.1 49 32.6
+             C 52.4 31.2 55.4 27.8 55.4 25.3
+             C 55.2 22.2 52.2 20.6 48.2 21
+             C 41.2 21.8 35.9 28.6 36.8 36 Z"/>
   </g>
-  <defs>
-    <linearGradient id="pinGradient" x1="0" y1="0" x2="256" y2="436" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#4F69FF"/>
-      <stop offset="1" stop-color="#2A3AC5"/>
-    </linearGradient>
-  </defs>
 </svg>
