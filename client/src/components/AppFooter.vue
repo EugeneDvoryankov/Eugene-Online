@@ -19,7 +19,6 @@ import { publicLink } from '@/seo';
         <div class="col-md-3 col-6 d-flex flex-column mb-4">
           <span class="fw-bold mb-2 footer-body-text">{{ t('footer.company') }}</span>
           <RouterLink :to="publicLink('/about-us', '?scrollTop=true')" class="footer-link">{{ t('nav.about') }}</RouterLink>
-          <RouterLink :to="publicLink('/contact', '?scrollTop=true')" class="footer-link">{{ t('nav.contact') }}</RouterLink>
           <RouterLink :to="publicLink('/blogs', '?scrollTop=true')" class="footer-link">{{ t('nav.blog') }}</RouterLink>
           <RouterLink :to="publicLink('/career', '?scrollTop=true')" class="footer-link">{{ t('nav.careers') }}</RouterLink>
         </div>

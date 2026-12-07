@@ -24,8 +24,8 @@ export const publicPages = {
     sv: { title: 'Blogg', description: 'Läs de senaste inläggen från Eugene-Online om företaget och vårt arbete med webbutveckling och IT.' },
   },
   '/career': {
-    en: { title: 'Careers in Web Development, Design & Marketing', description: 'Explore careers at Eugene-Online in software development, design and digital marketing.' },
-    sv: { title: 'Karriär inom webbutveckling, design & marknadsföring', description: 'Läs om karriärmöjligheter hos Eugene-Online inom utveckling, design och digital marknadsföring.' },
+    en: { title: 'Internships in Gothenburg', description: 'Explore internships at Eugene-Online in Gothenburg in web development, design, digital marketing and SEO.' },
+    sv: { title: 'Praktikplatser i Göteborg', description: 'Se lediga praktikplatser hos Eugene-Online i Göteborg inom webbutveckling, design, digital marknadsföring och SEO.' },
   },
 } satisfies Record<string, Record<Language, { title: string; description: string }>>;
 

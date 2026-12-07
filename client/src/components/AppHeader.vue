@@ -52,10 +52,7 @@
           >
             {{ t('nav.services') }}
           </RouterLink>
-          <RouterLink 
-            :to="publicLink('/contact')" class="header-link"
-            >{{ t('nav.contact') }}
-          </RouterLink>
+        
         </div>
       </div>
     </div>
