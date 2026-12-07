@@ -8,10 +8,6 @@
           <p class="card-text" style="white-space: pre-line">
             {{ t('about') }}
           </p>
-
-          <RouterLink :to="publicLink('/contact', '?scrollTop=true')" class="btn btn-primary align-self-center">
-            {{ t('contact.projectCta') }}
-          </RouterLink>
         </div>
       </div>
     </div>

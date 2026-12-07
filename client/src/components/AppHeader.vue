@@ -4,7 +4,7 @@
 
     <div class="header">
 
-      <RouterLink :to="publicLink('/')" class="logo-link d-none d-md-flex">
+      <RouterLink :to="publicLink('/')" class="logo-link" :aria-label="brandName">
         
         <img 
             :src="logo"
@@ -17,7 +17,7 @@
       </RouterLink>
 
       <div class="header-right">
-        <div class="d-flex flex-wrap align-items-center">
+        <div class="header-actions">
           <BButton
             variant="link"
             class="theme-toggle"
@@ -34,9 +34,11 @@
             type="button"
             class="language-toggle"
             :lang="language === 'en' ? 'sv' : 'en'"
+            :aria-label="language === 'en' ? 'Svenska' : 'English'"
             @click="switchLanguage"
           >
-            {{ language === 'en' ? 'Svenska' : 'English' }}
+            <span class="language-label">{{ language === 'en' ? 'Svenska' : 'English' }}</span>
+            <span class="language-code" aria-hidden="true">{{ language === 'en' ? 'SV' : 'EN' }}</span>
           </button>
           <RouterLink
             :to="publicLink('/')" class="header-link">
@@ -202,6 +204,10 @@ export default {
   background-color: rgba(255, 255, 255, 0.15);
 }
 
+.language-code {
+  display: none;
+}
+
 .header a {
   float: left;
   text-align: center;
@@ -231,16 +237,10 @@ export default {
   float: right;
 }
 
-@media screen and (max-width: 500px) {
-  .header a {
-    float: none;
-    display: block;
-    text-align: left;
-  }
-  
-  .header-right {
-    float: none;
-  }
+.header-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
 }
 
 .top-header {
@@ -270,6 +270,7 @@ export default {
 
 
 .logo-link  {
+  display: flex;
   float: left;
   align-items: center;
   padding: 0;
@@ -283,6 +284,66 @@ export default {
   height: 40px;
   max-width: 220px;
   object-fit: contain;
+}
+
+@media (max-width: 767.98px) {
+  .header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4px;
+    padding: 4px 8px;
+  }
+
+  .header .logo-link {
+    flex-shrink: 0;
+    padding: 0;
+  }
+
+  .company-logo {
+    height: clamp(24px, 8vw, 32px);
+  }
+
+  .company-name,
+  .language-label {
+    display: none;
+  }
+
+  .language-code {
+    display: inline;
+  }
+
+  .header-actions {
+    flex-wrap: nowrap;
+    column-gap: clamp(2px, 1vw, 6px);
+  }
+
+  .header-link,
+  .language-toggle {
+    white-space: nowrap;
+  }
+
+  .header a.header-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 2px;
+    font-size: clamp(0.7rem, 3.4vw, 0.875rem);
+    line-height: 1.15;
+  }
+
+  .theme-toggle {
+    min-height: 44px;
+    padding: 0 3px;
+    font-size: 1.1rem;
+  }
+
+  .language-toggle {
+    min-height: 32px;
+    margin-inline: 2px;
+    padding: 0 4px;
+    font-size: 0.75rem;
+  }
 }
 
 /* https://stackoverflow.com/questions/44808474 */
