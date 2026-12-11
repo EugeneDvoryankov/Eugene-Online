@@ -21,7 +21,7 @@ import * as auth from './services/auth';
 
 export default {
   setup() {
-    const whatsappUrl = computed(() => `https://wa.me/46700171837?text=${encodeURIComponent(t('home.whatsappMessage'))}`);
+    const whatsappUrl = computed(() => `https://wa.me/46736133574?text=${encodeURIComponent(t('home.whatsappMessage'))}`);
     return { t, whatsappUrl };
   },
   components: {
